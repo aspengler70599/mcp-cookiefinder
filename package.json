@@ -1,0 +1,12 @@
+{
+  "name": "cookie-crawler",
+  "version": "1.0.0",
+  "description": "DSGVO Cookie Audit Tool – crawlt eine Domain und erfasst Cookies vor/nach Consent",
+  "type": "module",
+  "scripts": {
+    "start": "node cookie-crawler.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.52.0"
+  }
+}

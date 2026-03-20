@@ -1,0 +1,6 @@
+{
+  "startUrl": "https://www.domain.tld",
+  "maxPages": 50,
+  "timeout": 15000,
+  "consentSelector": "auto"
+}
